@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Atlantic City Resort</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- GSAP CDN -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollToPlugin.min.js"></script>
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">ATLANTIC CITY</div>
+            <button class="hamburger-menu" id="hamburgerMenu" aria-label="Menú">
+                <span class="hamburger-line line-1"></span>
+                <span class="hamburger-line line-2"></span>
+                <span class="hamburger-line line-3"></span>
+                <span class="hamburger-line line-4"></span>
+            </button>
+            <ul class="nav-menu">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#alojamiento">Alojamiento</a></li>
+                <li><a href="#restaurantes">Restaurantes</a></li>
+                <li><a href="#entretenimiento">Entretenimiento</a></li>
+                <li><a href="#spa">Spa & Bienestar</a></li>
+                <li><a href="#reserva">Reserva</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <ul class="mobile-menu-list">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#alojamiento">Alojamiento</a></li>
+                <li><a href="#restaurantes">Restaurantes</a></li>
+                <li><a href="#entretenimiento">Entretenimiento</a></li>
+                <li><a href="#spa">Spa & Bienestar</a></li>
+                <li><a href="#reserva">Reserva</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="landscape-container">
+                <img src="img/sky.png" alt="Cielo" class="landscape-layer landscape-sky">
+                <img src="img/mountain3.png" alt="Montaña 3" class="landscape-layer landscape-mountain-3">
+                <img src="img/mountain2.png" alt="Montaña 2" class="landscape-layer landscape-mountain-2">
+                <img src="img/mountain1.png" alt="Montaña 1" class="landscape-layer landscape-mountain-1">
+                <img src="img/person.png" alt="Persona" class="landscape-layer landscape-person">
+            </div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">REDEFINE</span>
+                <span class="title-line">TU EXPERIENCIA</span>
+            </h1>
+            <p class="hero-subtitle">Bienvenido a Atlantic City Resort</p>
+            <p class="hero-description">
+                Un destino donde el lujo, la comodidad y el entretenimiento se encuentran.
+                Descubre un mundo de experiencias inolvidables diseñadas para superar tus expectativas.
+            </p>
+            <button class="cta-button" onclick="scrollToReserva()">Reservar Ahora</button>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- Alojamiento Section -->
+    <section id="alojamiento" class="section parallax-section">
+        <div class="section-header">
+            <span class="section-number">01</span>
+            <h2 class="section-title">ALOJAMIENTO</h2>
+        </div>
+        <div class="section-content">
+            <div class="content-text">
+                <h3>Habitaciones y Suites de Lujo</h3>
+                <p>
+                    Experimenta el confort en su máxima expresión. Nuestras habitaciones y suites
+                    están diseñadas para ofrecerte una experiencia única, combinando elegancia,
+                    tecnología y vistas espectaculares.
+                </p>
+                <ul class="feature-list">
+                    <li>Suites Presidenciales con vista al mar</li>
+                    <li>Habitaciones Ejecutivas con balcón privado</li>
+                    <li>Departamentos familiares completamente equipados</li>
+                    <li>Villas de lujo con piscina privada</li>
+                </ul>
+            </div>
+            <div class="content-images">
+                <div class="image-card parallax-img" data-speed="0.2">
+                    <img src="https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80" alt="Suite Presidencial" class="card-image">
+                </div>
+                <div class="image-card parallax-img" data-speed="0.3">
+                    <img src="https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80" alt="Habitación Ejecutiva" class="card-image">
+                </div>
+                <div class="image-card parallax-img" data-speed="0.25">
+                    <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80" alt="Villa de Lujo" class="card-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Restaurantes Section -->
+    <section id="restaurantes" class="section parallax-section dark-section">
+        <div class="section-header">
+            <span class="section-number">02</span>
+            <h2 class="section-title">RESTAURANTES</h2>
+        </div>
+        <div class="section-content reverse">
+            <div class="content-images">
+                <div class="image-card parallax-img" data-speed="0.2">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&q=80" alt="Restaurante Gourmet" class="card-image">
+                </div>
+                <div class="image-card parallax-img" data-speed="0.3">
+                    <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Bar & Lounge" class="card-image">
+                </div>
+                <div class="image-card parallax-img" data-speed="0.25">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80" alt="Terraza al Aire Libre" class="card-image">
+                </div>
+            </div>
+            <div class="content-text">
+                <h3>Gastronomía de Clase Mundial</h3>
+                <p>
+                    Disfruta de una experiencia culinaria excepcional en nuestros restaurantes,
+                    donde chefs reconocidos internacionalmente crean platos únicos con ingredientes
+                    frescos y locales.
+                </p>
+                <ul class="feature-list">
+                    <li>Restaurante gourmet con menú degustación</li>
+                    <li>Bar y lounge con cócteles artesanales</li>
+                    <li>Terraza al aire libre con vista panorámica</li>
+                    <li>Servicio de room service 24/7</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Entretenimiento Section -->
+    <section id="entretenimiento" class="section parallax-section">
+        <div class="section-header">
+            <span class="section-number">03</span>
+            <h2 class="section-title">ENTRETENIMIENTO</h2>
+        </div>
+        <div class="section-content">
+            <div class="content-text">
+                <h3>Diversión Sin Límites</h3>
+                <p>
+                    Atlantic City Resort ofrece una amplia gama de opciones de entretenimiento
+                    para todas las edades. Desde actividades acuáticas hasta espectáculos en vivo,
+                    cada momento está diseñado para crear recuerdos inolvidables.
+                </p>
+                <ul class="feature-list">
+                    <li>Casino con juegos de clase mundial</li>
+                    <li>Piscinas infinitas y jacuzzis</li>
+                    <li>Centro de entretenimiento con shows en vivo</li>
+                    <li>Actividades acuáticas y deportes</li>
+                    <li>Club infantil con supervisión profesional</li>
+                </ul>
+            </div>
+            <div class="content-images">
+                <div class="image-card parallax-img" data-speed="0.2">
+                    <img src="https://images.unsplash.com/photo-1596838132731-3301c3fd4317?w=800&q=80" alt="Casino" class="card-image">
+                </div>
+                <div class="image-card parallax-img" data-speed="0.3">
+                    <img src="https://images.unsplash.com/photo-1576610616656-d3aa5d1f4534?w=800&q=80" alt="Piscina Infinita" class="card-image">
+                </div>
+                <div class="image-card parallax-img" data-speed="0.25">
+                    <img src="https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&q=80" alt="Show en Vivo" class="card-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spa & Bienestar Section -->
+    <section id="spa" class="section parallax-section dark-section">
+        <div class="section-header">
+            <span class="section-number">04</span>
+            <h2 class="section-title">SPA & BIENESTAR</h2>
+        </div>
+        <div class="section-content reverse">
+            <div class="content-images">
+                <div class="image-card parallax-img" data-speed="0.2">
+                    <img src="https://images.unsplash.com/photo-1544161515-4ab6ce6db874?w=800&q=80" alt="Spa de Lujo" class="card-image">
+                </div>
+                <div class="image-card parallax-img" data-speed="0.3">
+                    <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=800&q=80" alt="Gimnasio Premium" class="card-image">
+                </div>
+                <div class="image-card parallax-img" data-speed="0.25">
+                    <img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?w=800&q=80" alt="Yoga & Meditación" class="card-image">
+                </div>
+            </div>
+            <div class="content-text">
+                <h3>Renovación y Relajación</h3>
+                <p>
+                    Sumérgete en un oasis de tranquilidad y bienestar. Nuestro spa de clase mundial
+                    ofrece tratamientos personalizados diseñados para rejuvenecer tu cuerpo y mente.
+                </p>
+                <ul class="feature-list">
+                    <li>Tratamientos faciales y corporales de lujo</li>
+                    <li>Gimnasio completamente equipado</li>
+                    <li>Clases de yoga y meditación</li>
+                    <li>Sauna, baño turco y jacuzzi</li>
+                    <li>Terapias de masaje especializadas</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reserva Section -->
+    <section id="reserva" class="section reservation-section">
+        <div class="reservation-content">
+            <h2 class="reservation-title">Reserva tu Experiencia</h2>
+            <p class="reservation-subtitle">Completa el formulario y nuestro equipo se pondrá en contacto contigo</p>
+            <form class="reservation-form" id="reservationForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="nombre">Nombre Completo</label>
+                        <input type="text" id="nombre" name="nombre" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Correo Electrónico</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="telefono">Teléfono</label>
+                        <input type="tel" id="telefono" name="telefono" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="fecha-llegada">Fecha de Llegada</label>
+                        <input type="date" id="fecha-llegada" name="fecha-llegada" required>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="fecha-salida">Fecha de Salida</label>
+                        <input type="date" id="fecha-salida" name="fecha-salida" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="huespedes">Número de Huéspedes</label>
+                        <select id="huespedes" name="huespedes" required>
+                            <option value="">Seleccione...</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5+">5 o más</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="tipo-alojamiento">Tipo de Alojamiento</label>
+                    <select id="tipo-alojamiento" name="tipo-alojamiento" required>
+                        <option value="">Seleccione...</option>
+                        <option value="suite-presidencial">Suite Presidencial</option>
+                        <option value="habitacion-ejecutiva">Habitación Ejecutiva</option>
+                        <option value="departamento-familiar">Departamento Familiar</option>
+                        <option value="villa-lujo">Villa de Lujo</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <label for="mensaje">Mensaje Adicional (Opcional)</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Cuéntanos sobre tus preferencias o necesidades especiales..."></textarea>
+                </div>
+                <button type="submit" class="submit-button">Enviar Reserva</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="section contact-section">
+        <div class="contact-content">
+            <h2 class="contact-title">Únete a Atlantic City</h2>
+            <p class="contact-subtitle">Construye el futuro del entretenimiento y la hospitalidad</p>
+            <p class="contact-description">
+                Como líder en el sector del entretenimiento con más de 1,200 empleados,
+                estamos transformando la experiencia del cliente a través de tecnología innovadora
+                y un enfoque data-driven.
+            </p>
+            <div class="contact-buttons">
+                <button class="contact-button" onclick="scrollToReserva()">Reservar Ahora</button>
+                <button class="contact-button secondary">Contactar</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Explorar</h4>
+                <ul>
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#alojamiento">Alojamiento</a></li>
+                    <li><a href="#restaurantes">Restaurantes</a></li>
+                    <li><a href="#entretenimiento">Entretenimiento</a></li>
+                    <li><a href="#spa">Spa & Bienestar</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Servicios</h4>
+                <ul>
+                    <li><a href="#">Reservas</a></li>
+                    <li><a href="#">Eventos</a></li>
+                    <li><a href="#">Membresías</a></li>
+                    <li><a href="#">Promociones</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contacto</h4>
+                <ul>
+                    <li>Tel: +1 (555) 123-4567</li>
+                    <li>Email: info@atlanticcityresort.com</li>
+                    <li>Dirección: Atlantic City, NJ</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Atlantic City Resort. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
